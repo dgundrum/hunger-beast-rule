@@ -1,0 +1,26 @@
+{
+  "HBR.ModuleName": "Hunger Beast Rule",
+
+  "HBR.Settings.Enabled": "Enable Hunger Beast Rule",
+  "HBR.Settings.EnabledHint": "Master toggle. When enabled, Beast-driven rolls where the dice pool is lower than Hunger will have their Hunger dice raised to equal the actor's Hunger value.",
+
+  "HBR.Settings.NotifyOnTrigger": "Notify when rule triggers",
+  "HBR.Settings.NotifyOnTriggerHint": "Post a GM-only chat message when the Hunger Beast Rule activates on a roll.",
+
+  "HBR.Settings.AllSkills": "⚠ Apply to ALL skill rolls",
+  "HBR.Settings.AllSkillsHint": "When enabled, the Beast Rule applies to every skill roll — social, mental, and physical alike. Overrides all category settings below. For storytellers who want hunger to affect everything.",
+
+  "HBR.Settings.PhysicalAttributes": "Physical attributes",
+  "HBR.Settings.PhysicalAttributesHint": "Apply the Beast Rule to rolls involving Strength, Dexterity, or Stamina. Default: on.",
+
+  "HBR.Settings.CombatSkills": "Combat skills",
+  "HBR.Settings.CombatSkillsHint": "Apply the Beast Rule to Brawl, Melee, Firearms, and Athletics rolls. Default: on.",
+
+  "HBR.Settings.PursuitSkills": "Pursuit & survival skills",
+  "HBR.Settings.PursuitSkillsHint": "Apply the Beast Rule to Drive, Stealth, and Survival rolls. Default: on.",
+
+  "HBR.Settings.Intimidation": "Intimidation",
+  "HBR.Settings.IntimidationHint": "Apply the Beast Rule to Intimidation rolls. The Beast is genuinely terrifying — a starving vampire threatening someone isn't performing intimidation, they are what their prey fears. Default: on.",
+
+  "HBR.Notification": "{name}'s Beast takes hold — pool was {pool}, Hunger is {hunger}. Hunger dice raised to match."
+}
